@@ -1,0 +1,9 @@
+Video URL:
+https://rating323.github.io/player/?list=https://raw.githubusercontent.com/rating323/b9161f35a59c6546/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://rating323.github.io/player/?list=https://raw.githubusercontent.com/rating323/b9161f35a59c6546/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng ([RedDeadEncode \ Tokumei \ JySzE] Signs And Songs): https://user-images.lasyhost.tech/subtitles/0639712bd7e9ce518b64d2bf4f804d1e.ass
+  - eng ([RedDeadEncode \ Tokumei \ JySzE] English): https://user-images.lasyhost.tech/subtitles/bc590fd9cb42dc3b47f48d22fe0a46a3.ass
